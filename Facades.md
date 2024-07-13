@@ -1,0 +1,3 @@
+Instead of interacting directly with game objects, I've created a system of facades to interface with them. This is to make new development easier and testable through the use of test adapters.
+
+The original issue is that trying to test code that touches game objects directly gets a SecurityException because we're not allowed to run external code (ECalls). Since I want all of my code to be testable I had to find another way.
