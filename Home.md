@@ -1,0 +1,1 @@
+Welcome to the lobotomy-corporation-mods wiki! This is where I'll chronicle my lessons from the adventures into Harmony patching and navigating Lobotomy Corporation's code.
