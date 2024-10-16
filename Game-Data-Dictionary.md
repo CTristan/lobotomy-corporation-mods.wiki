@@ -12,7 +12,7 @@ Contains the following enum values:
 * HAIR (Not used)
 * RIGHTHAND (These gifts use an additional attachType value to differentiate between HAND1 and HAND2)
 * BODY_UP (Brooches)
-* RIBBORN (Neckware)
+* RIBBORN (Neckwear)
 * RIGHTCHEEK
 * FACE
 * BACK
