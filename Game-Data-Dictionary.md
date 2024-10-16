@@ -27,6 +27,6 @@ Used along with EGOgiftAttachRegion to determine which slot an EGO gift appears 
 Contains the following values:
 
 * ADD (The majority of gifts will have this attach type)
-* REPLACE
+* REPLACE (The "2" slots use this attach type)
 * SPECIAL_ADD (Used for temporary abnormality effects, specifically Snow Queen's icicle and Plague Doctor's blessing)
 
